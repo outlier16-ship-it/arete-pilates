@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://outlier16-ship-it.github.io/arete-pilates/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://outlier16-ship-it.github.io/arete-pilates/assets/og-cover.jpg</image:loc>
+      <image:title>아레테필라테스 수지동천점 리포머 홀</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://outlier16-ship-it.github.io/arete-pilates/assets/hero-studio-1600.webp</image:loc>
+      <image:title>아레테필라테스 수지동천점 4층 스튜디오 전경</image:title>
+    </image:image>
+  </url>
+</urlset>

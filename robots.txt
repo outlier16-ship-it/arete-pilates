@@ -1,0 +1,25 @@
+# 아레테필라테스 수지동천점 공식 홈페이지
+# 주의: 이 파일은 https://outlier16-ship-it.github.io/arete-pilates/robots.txt 로만 존재한다.
+# 크롤러는 호스트 루트(https://outlier16-ship-it.github.io/robots.txt)만 읽으므로
+# 프로젝트 사이트에서는 이 파일이 실제로 적용되지 않는다(루트는 404 → 기본 허용).
+# 따라서 색인을 막는 요소는 없고, 아래 Sitemap 줄은 문서화 목적이다.
+# 사이트맵은 네이버 서치어드바이저·구글 서치콘솔에 직접 제출한다.
+
+User-agent: *
+Allow: /
+
+# 검색·AI 크롤러 명시 허용 (기본 허용이지만 의사를 남겨 둔다)
+User-agent: Yeti
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://outlier16-ship-it.github.io/arete-pilates/sitemap.xml
